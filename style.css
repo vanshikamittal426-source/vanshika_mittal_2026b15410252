@@ -1,0 +1,55 @@
+body {
+    font-family: Arial;
+    line-height: 1.6;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: purple;
+}
+
+h2 {
+    color: darkblue;
+}
+
+.img1 {
+    float: left;
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+    border: 2px solid black;
+    padding: 5px;
+}
+
+.img2 {
+    float: right;
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+    border: 2px solid black;
+    padding: 5px;
+}
+
+p {
+    text-align: justify;
+}
+
+h2:nth-of-type(2) {
+    clear: both;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+    background-color: lightgray;
+    padding: 10px;
+}
+.img3 {
+    float: right;
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+    border: 2px solid black;
+    padding: 5px;
+}
